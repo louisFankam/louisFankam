@@ -1,109 +1,67 @@
-\<div align="center">
+<h1 align="center">Fankam Youaleu Louis Dominique</h1>
 
-# 👋 Salut, moi c'est Fankam Youaleu Louis Dominique
+<p align="center">
+  Full Stack Developer | Systems & Network Administration | Cybersecurity
+</p>
 
-### Développeur Full Stack | Systèmes & Réseaux | Cybersécurité
-
-Je conçois des applications web et des solutions numériques, tout en développant mes compétences en administration des infrastructures, réseaux et cybersécurité.
-
-Mon objectif : concevoir des systèmes fiables, sécurisés et évolutifs, en combinant développement logiciel, infrastructure et sécurité informatique.
-
-📍 Conakry, Guinée
-
-\</div>
+<p align="center">
+  Développeur informatique intéressé par la conception d'applications, l'administration des infrastructures et la sécurisation des systèmes d'information.
+</p>
 
 ---
 
-## 🧑‍💻 À propos
+### Expertise
 
-- 🎓 Formation en Informatique, spécialité Programmation et Développement.
-- 🌐 Expérience dans le développement d'applications web et la digitalisation.
-- 🖥️ Intérêt pour l'administration Windows Server et Linux.
-- 🔐 Orientation professionnelle vers la cybersécurité défensive (Blue Team).
-- 🛡️ Exploration des solutions SIEM, de la supervision et de la détection d'incidents.
-- 🚀 Passionné par la conception de solutions technologiques répondant à des problèmes réels.
+**Development**
 
----
+<p>
+<a href="https://www.php.net/"><img src="https://skillicons.dev/icons?i=php" /></a>
+<a href="https://laravel.com/"><img src="https://skillicons.dev/icons?i=laravel" /></a>
+<a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" /></a>
+<a href="https://spring.io/projects/spring-boot"><img src="https://skillicons.dev/icons?i=spring" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" /></a>
+<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" /></a>
+<a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" /></a>
+<a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" /></a>
+<a href="https://flutter.dev/"><img src="https://skillicons.dev/icons?i=flutter" /></a>
+<a href="https://dart.dev/"><img src="https://skillicons.dev/icons?i=dart" /></a>
+</p>
 
-## ⚙️ Domaines techniques
+**Databases**
 
-### 💻 Développement
+<p>
+<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" /></a>
+<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" /></a>
+<a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite" /></a>
+</p>
 
-\<p> \<img src="[https://skillicons.dev/icons?i=php,laravel,java,js,ts,react,nextjs,flutter,dart,html,css,tailwind](https://skillicons.dev/icons?i=php,laravel,java,js,ts,react,nextjs,flutter,dart,html,css,tailwind)" /> \</p>
+**Systems & Infrastructure**
 
-### 🗄️ Bases de données et Backend
+<p>
+<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" /></a>
+<a href="https://www.microsoft.com/windows-server"><img src="https://skillicons.dev/icons?i=windows" /></a>
+<a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" /></a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" /></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" /></a>
+</p>
 
-\<p> \<img src="[https://skillicons.dev/icons?i=mysql,postgres,sqlite,nodejs,spring](https://skillicons.dev/icons?i=mysql,postgres,sqlite,nodejs,spring)" /> \</p>
+**Cybersecurity & Monitoring**
 
-### 🖥️ Systèmes, Réseaux & Infrastructure
-
-\<p> \<img src="[https://skillicons.dev/icons?i=linux,windows,docker,git,github,bash](https://skillicons.dev/icons?i=linux,windows,docker,git,github,bash)" /> \</p>
-
-### 🔐 Cybersécurité
-
-- Wazuh
-- ELK Stack (Elasticsearch, Logstash, Kibana)
-- Nmap
-- Burp Suite
-- Metasploit
-- OWASP Top 10
-- Analyse et détection d'incidents
-- Sécurité des réseaux
-
----
-
-## 🚀 Projets à découvrir
-
-| Projet                                                                  | Description                                              |
-| ----------------------------------------------------------------------- | -------------------------------------------------------- |
-| [CyberGuard](https://github.com/louisFankam/cyberguard)                 | Outils et expérimentations en cybersécurité              |
-| [Pavin](https://github.com/louisFankam/pavin)                           | Plateforme de gestion de l'enregistrement des naissances |
-| [EduMali](https://github.com/louisFankam/edumali)                       | Solution de gestion scolaire                             |
-| [Karia](https://github.com/louisFankam/karia)                           | Application d'orientation scolaire                       |
-| [Portfolio](https://github.com/louisFankam/portfolio)                   | Portfolio professionnel                                  |
-| [Extension Phishing](https://github.com/louisFankam/extension-phishing) | Extension de protection contre le phishing               |
+<p>
+<a href="https://wazuh.com/"><img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white" /></a>
+<a href="https://www.elastic.co/"><img src="https://img.shields.io/badge/Elastic-005571?style=for-the-badge&logo=elastic&logoColor=white" /></a>
+<a href="https://nmap.org/"><img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" /></a>
+<a href="https://portswigger.net/burp"><img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" /></a>
+<a href="https://www.metasploit.com/"><img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" /></a>
+</p>
 
 ---
 
-## 📚 Actuellement en apprentissage
-
-- Administration avancée de Windows Server.
-- Active Directory, DNS et DHCP.
-- Réseaux informatiques et certification CCNA.
-- Sécurité des infrastructures et des systèmes.
-- Supervision et détection des menaces (SOC / Blue Team).
-- Virtualisation et conteneurisation avec VMware et Docker.
-
----
-
-## 📊 Statistiques GitHub
-
-\<div align="center">
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=louisFankam&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=louisFankam\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=louisFankam&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=louisFankam\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<img width="95%" src="[https://streak-stats.demolab.com?user=louisFankam&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=louisFankam\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
-
----
-
-## 🤝 Contact
-
-\<div align="center">
-
-**Toujours ouvert aux collaborations, aux échanges techniques et aux opportunités professionnelles.**
-
-
-
-\</div>
-
----
-
-\<div align="center">
-
-*Construire, apprendre, sécuriser et évoluer. 🚀*
-
-\</div>
+<p align="center">
+  <a href="https://github.com/louisFankam">
+    <img src="https://github-readme-stats.vercel.app/api?username=louisFankam&show_icons=true&hide_border=true&theme=transparent" height="150" />
+  </a>
+  <a href="https://github.com/louisFankam">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=louisFankam&layout=compact&hide_border=true&theme=transparent" height="150" />
+  </a>
+</p>
