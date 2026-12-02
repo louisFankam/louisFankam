@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Fankam Youaleu Louis Dominique">
+</p>
+
 <h1 align="center">Fankam Youaleu Louis Dominique</h1>
 
 <p align="center">
